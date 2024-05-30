@@ -24,10 +24,10 @@ The functional requirement exists to generalize the content of the feature. In s
 The domain requirement is often used to describe the interaction between the solution which is to be used and the law. Contrary to the other two, it can be pretty straightforward, or have a high level of abstraction, it depends of the law, and its criticality.
 >Example: The system which is to be developed, won't share sensitive data of their users, accordingly to U.S. Privacy Act of 1974, HIPAA, COPPA, and the Gramm-Leach-Bliley Act.
 ***
-##2.Development
+## 2. Development
 ### 2.1 Project Overview
 ### 2.2 Functional Requirements
-###2.3 Non-Functional Requirements
+### 2.3 Non-Functional Requirements
 ***
 ##3.Conclusion
 
