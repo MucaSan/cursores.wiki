@@ -1,1 +1,1 @@
-Welcome to the SecurityMessaging wiki!
+Welcome to the Cursores wiki!
