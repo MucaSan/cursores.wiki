@@ -26,10 +26,17 @@ The domain requirement is often used to describe the interaction between the sol
 ***
 ## 2. Development
 ### 2.1 Project Overview
+#### 2.1.1 Purpose
+The purpose of this solution is to aid guest and system users to safely send their messages, across hash generated links and privileged access keys throughout a third party solution and the sender of the message. This said, the system will be aiming towards some DevOps practices, including Behavior Driven Development (BDD) and Test Driven Development (TDD) and simple cybersecurity practices, including but not necessarily exclusive to: Cryptography, Cross Site Scripting (XSS)  and SQL Injection.
+#### 2.1.2 Backend Architecture
+The backend of the application will be built upon Java, alongside its famous framework, Spring Boot. The choice of the framework comes from its stability and the possibility to take it across multiple platforms. The version to be used is the new Long-Term Support (LTS) version of Java, JDK-21. Build tools include: Git, Github, Maven and IntelliJ IDEA Community Edition as Integrated Development Environment (IDE).
+
+Another key factor is the logging system and how the system handles data. For the logging system for treatment of exceptions, we'd use Log4j logging system, which provides flexibility on the action messages, with keywords such as: **FATAL**, **ERROR**, **INFO**, **TRACE** and **SUCCESS**, and having different sources of messages, for instance: **file**, **database** and **API**
+> For further reading, yet simple content: [Here](https://medium.com/@AlexanderObregon/best-practices-for-java-logging-43cbc5f1b702)
 ### 2.2 Functional Requirements
 ### 2.3 Non-Functional Requirements
 ***
-##3.Conclusion
+## 3.Conclusion
 
 
 
