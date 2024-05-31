@@ -2,7 +2,7 @@
 ***
 ## 1. Introduction
    ### 1.1 Key Factors
-   The purpose of this documentation is to properly describe the outputs, inputs, arguments and workflow of SecurityMessaging, throughout formal and rigorous methods. For such, it's required to have in mind key factors to be considered into the documentation, which are:
+   The purpose of this documentation is to properly describe the outputs, inputs, arguments and workflow of **Cursores**, throughout formal and rigorous methods. For such, it's required to have in mind key factors to be considered into the documentation, which are:
    * What is the feature to be implemented?
    * How can the feature be implemented? 
    * Technical details of the implementation
@@ -15,26 +15,84 @@ That's why, beforehand, we classify the requirements as: **Non-Functional**, **F
    For further reading, consider taking a look into this link: [Click here! ](https://www.geeksforgeeks.org/software-engineering-classification-of-software-requirements/)
 
 #### 1.2.1 Non-Functional Requirement
+
 The non-functional requirement is used to specifically describe how the implementation of the feature will go. Alongside the technical details, its main purpose is to be objective, and describe the how's-to in such an aspect which it won't leave doubts. With a low level of abstraction, it's best suitable in scenarios where detail and precision are unavoidable.
 >Example: The system should be programmed in Java 17+, have MariaDB as database and be hosted in the AWS cloud service.
+
 #### 1.2.2 Functional Requirement
+
 The functional requirement exists to generalize the content of the feature. In such a manner, that it is often used to describe to the stakeholders the idea of the feature, or of the solution. With a high level of abstraction, it's the best fit whenever simplicity and straightforwardness are taken into account. 
 >Example: The system should have a Login Page, with username and password labels and their textboxes.
+
 #### 1.2.3 Domain Requirement
+
 The domain requirement is often used to describe the interaction between the solution which is to be used and the law. Contrary to the other two, it can be pretty straightforward, or have a high level of abstraction, it depends of the law, and its criticality.
 >Example: The system which is to be developed, won't share sensitive data of their users, accordingly to U.S. Privacy Act of 1974, HIPAA, COPPA, and the Gramm-Leach-Bliley Act.
 ***
 ## 2. Development
 ### 2.1 Project Overview
 #### 2.1.1 Purpose
-The purpose of this solution is to aid guest and system users to safely send their messages, across hash generated links and privileged access keys throughout a third party solution and the sender of the message. This said, the system will be aiming towards some DevOps practices, including Behavior Driven Development (BDD) and Test Driven Development (TDD) and simple cybersecurity practices, including but not necessarily exclusive to: Cryptography, Cross Site Scripting (XSS)  and SQL Injection.
+
+The purpose of this solution is to aid guest and system users to safely send their messages, across hash generated links and privileged access keys throughout a third party solution and the sender of the message. This said, the system will be aiming towards some DevOps practices, including Behavior Driven Development (BDD) and **Test Driven Development** (TDD) and simple cybersecurity practices, including but not necessarily exclusive to: **Cryptography**, **Cross Site Scripting** (XSS)  and **SQL Injection**.
+
 #### 2.1.2 Backend Architecture
+
 The backend of the application will be built upon Java, alongside its famous framework, Spring Boot. The choice of the framework comes from its stability and the possibility to take it across multiple platforms. The version to be used is the new Long-Term Support (LTS) version of Java, JDK-21. Build tools include: Git, Github, Maven and IntelliJ IDEA Community Edition as Integrated Development Environment (IDE).
 
-Another key factor is the logging system and how the system handles data. For the logging system for treatment of exceptions, we'd use Log4j logging system, which provides flexibility on the action messages, with keywords such as: **FATAL**, **ERROR**, **INFO**, **TRACE** and **SUCCESS**, and having different sources of messages, for instance: **file**, **database** and **API**
+Another key factor is the logging system for treatment of exceptions, which we'd use Log4j logging system, which provides flexibility on the action messages, with keywords such as: **FATAL**, **ERROR**, **INFO**, **TRACE** and **SUCCESS**, and having different sources of messages, for instance: **file**, **database** and **API**
 > For further reading, yet simple content: [Here](https://medium.com/@AlexanderObregon/best-practices-for-java-logging-43cbc5f1b702)
-### 2.2 Functional Requirements
-### 2.3 Non-Functional Requirements
+
+The logging system cannot be implemented, if there isn't anything to log. And for that, we'd have the integrations of the RESTful **Application Programming Interface** (API) with the database. The **API** would be developed with Spring Boot, however, the defactor technology to be used is still under consideration, this change will be done on the ** Non-Functional Requirements** section. The choice of the technology to be undertaken  isn't clear, as there are many Spring Boot dependencies which won't work on Java 21, only on 17 or lower.
+
+#### 2.1.3 Frontend Architecture
+
+The application's frontend page will be built upon **Angular** framework, alongside **Typescript**, **HTML** and **CSS** (SASS if necessary). Given that's true, with Typescript as a strong statically typed programming language, it'll improve the experience of development, when integrating it with Java, as the backend. Build tools include: **Figma**, **Canva** and **Visual Studio Code** as the frontend **IDE**. 
+
+### 2.2 Login Page 
+> 2.2.1 User story: **As the system user, I want to log in the page**
+#### 2.2.1.1 Functional Requirement
+**Login Section**
+* The system must allow the user to log in with username and password.
+* The system must throw an error window or message, if any invalid operation is done.
+* The system must throw a success operation window or message, if any successful operation is done (except the login).
+* The system should allow the user to check up if their password is correctly written.
+* The system should pop-up an alert window and message if they want to check up their password. 
+* The system should allow the user to log in with their Google Account credentials.
+
+**Miscellaneous**
+* The system must allow the user to recover their password, given they forgot it.
+
+#### 2.2.1.2 Non-Functional Requirement
+**Login Section**
+* The system must have a response less than 3 seconds to allow the user to log as a system user.
+* The system should allow the insert the username as their register e-mail.
+* The system's login section must have two labels, they respectively being **Username** and **Password** and their HTML ID should be "lblUsername" and "lblPassword".
+* The system's login section must have two textboxes, with their HTML ID as "txtUsername" and "txtPassword", them logically positioned below their element label.
+* The system must color the username textbox border as red, if the user has written a non-existent username. 
+* The system must color the password textbox border as red, if the user has written a wrong password and if it exists.
+* The system must color the password's and username's textboxes borders as red, if the user tries to log in with both text fields as empty.
+* The system must have a checkbox as the action to view the password, it should be displayed in (GIVEN_COLOR) and should have an ID named "chkViewPassword".
+* The system must have a label next to the checkbox, it should be displayed in (GIVEN_COLOR) and should have an ID named "lblViewPassword".
+* Whenever the user clicks on the checkbox to view the password and the password text is hidden, then the system must throw a warning message with a window, with two buttons, their texts content being: "No" and "Yes".
+* The system must have the warning window's buttons to be positioned on the same line, and with a given margin. 
+* The system must have the warning window's buttons with the following HTML IDs: "btnNo", when its text is "No" and "btnYes" when its text is "Yes".
+* The system must have the "btnNo" button to be positioned on the left of the "btnYes" button.
+* The system must have the "btnNo" button to be highlighted with a different color, to indicate that it proceeds with the action of viewing the passsword, for security reasons.
+* The system must have a button to login in with your Google credentials, its HTML ID should be "btnGoogle" and it should have a Google icon to indicate the authentication throughout it.
+* The system must have a button to indicate whether the user forgot the password and its text should be bold and displayed in (GIVEN_COLOR).
+* The system's frontend must call a GET method whenever trying to retrieve data for the user across the API to the database to then return to the frontend. 
+* The system's backend must log the request from the frontend and its text should be "Processing existence for %given_user_name and the given password...".
+* The system's API must throw a success message when properly retrieving the user, with the correct username and password, it being: "Successfully retrieved the user %given_user_name from the database!".
+* The system's API must return the successful status to the frontend.
+* The system's frontend must receive the API successful status, and then call another GET method to login into the application. 
+ 
+
+#### 2.2.1.3 Domain Requirement 
+## 2.3 Create Account Page
+## 2.4 Forgot Account Page
+## 2.5 Send Message Page
+## 2.6 Access Message Page
+## 2.7 General 
 ***
 ## 3.Conclusion
 
