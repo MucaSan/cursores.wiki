@@ -81,12 +81,23 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system must have a button to login in with your Google credentials, its HTML ID should be "btnGoogle" and it should have a Google icon to indicate the authentication throughout it.
 * The system must have a button to indicate whether the user forgot the password and its text should be bold and displayed in (GIVEN_COLOR).
 * The system's frontend must call a GET method whenever trying to retrieve data for the user across the API to the database to then return to the frontend. 
+* The system's frontend JSON body request to check the user's existence should have 3 variables, them being: username,password, has_logged_with_google.
 * The system's backend must log the request from the frontend and its text should be "Processing existence for %given_user_name and the given password...".
 * The system's API must throw a success message when properly retrieving the user, with the correct username and password, it being: "Successfully retrieved the user %given_user_name from the database!".
 * The system's API must throw an error message when not retrieving the user, with the given username and password. Its content being: "Unsuccessfully retrieved the user %given_user_name with the given password."
+* The system's API must throw an error message more specific, after not being able to retrieve the given user, if and only if the user's existence with those username and password isn't to be found. Its content being: "Unable to find user with the username: %given_user_name"
 * The system's API must return the successful status to the frontend.
 * The system's frontend must receive the API successful status, and then call another GET method to login into the application. 
-* The system's API must get the method, and then returns the respective content to the frontend to load it up. 
+* The system's API must get the method, and then return the respective content to the frontend to load it up. 
+* The system's frontend must return after the successful status for the entry to the login, a JSON body with only the username."
+* The system's API must return to the frontend to load up the list of the messages still valid and their ids, to sort the view for the user.
+
+**Miscellaneous**
+* The system should have a forget password button or a highlighted label, any of them, colored with (GIVEN_COLOR) and bold.
+* The system's forget password element content should be: "Forgot Password?"
+* The system's forget password element should be below the password's textbox, with a margin of distance from it. 
+* When the user clicks on the forget password element, the system should display a new window which warns the user that a password change e-mail has been sent. 
+* 
 
 #### 2.2.1.3 Domain Requirement 
 ## 2.3 Create Account Page
