@@ -55,12 +55,7 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system must allow the user to log in with username and password.
 * The system must throw an error window or message, if any invalid operation is done.
 * The system must throw a success operation window or message, if any successful operation is done (except the login).
-* The system should allow the user to check up if their password is correctly written.
-* The system should pop-up an alert window and message if they want to check up their password. 
 * The system should allow the user to log in with their Google Account credentials.
-
-**Miscellaneous**
-* The system must allow the user to recover their password, given they forgot it.
 
 #### 2.2.1.2 Non-Functional Requirement
 **Login Section**
@@ -71,15 +66,7 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system must color the username textbox border as red, if the user has written a non-existent username. 
 * The system must color the password textbox border as red, if the user has written a wrong password and if it exists.
 * The system must color the password's and username's textboxes borders as red, if the user tries to log in with both text fields as empty.
-* The system must have a checkbox as the action to view the password, it should be displayed in (GIVEN_COLOR) and should have an ID named "chkViewPassword".
-* The system must have a label next to the checkbox, it should be displayed in (GIVEN_COLOR) and should have an ID named "lblViewPassword".
-* Whenever the user clicks on the checkbox to view the password and the password text is hidden, then the system must throw a warning message with a window, with two buttons, their texts content being: "No" and "Yes".
-* The system must have the warning window's buttons to be positioned on the same line, and with a given margin. 
-* The system must have the warning window's buttons with the following HTML IDs: "btnNo", when its text is "No" and "btnYes" when its text is "Yes".
-* The system must have the "btnNo" button to be positioned on the left of the "btnYes" button.
-* The system must have the "btnNo" button to be highlighted with a different color, to indicate that it proceeds with the action of viewing the passsword, for security reasons.
 * The system must have a button to login in with your Google credentials, its HTML ID should be "btnGoogle" and it should have a Google icon to indicate the authentication throughout it.
-* The system must have a button to indicate whether the user forgot the password and its text should be bold and displayed in (GIVEN_COLOR).
 * The system's frontend must call a GET method whenever trying to retrieve data for the user across the API to the database to then return to the frontend. 
 * The system's frontend JSON body request to check the user's existence should have 3 variables, them being: username,password, has_logged_with_google.
 * The system's backend must log the request from the frontend and its text should be "Processing existence for %given_user_name and the given password...".
@@ -90,20 +77,32 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's frontend must receive the API successful status, and then call another GET method to login into the application. 
 * The system's API must get the method, and then return the respective content to the frontend to load it up. 
 * The system's frontend must return after the successful status for the entry to the login, a JSON body with only the username."
-* The system's API must return to the frontend to load up the list of the messages still valid and their ids, to sort the view for the user.
 
-**Miscellaneous**
+
+#### 2.2.1.3 Domain Requirement 
+## 2.3 Create Account Page
+#### 2.2.1.1 Functional Requirement
+#### 2.2.1.2 Non-Functional Requirement
+## 2.4 Forgot Account Page
+#### 2.2.1.1 Functional Requirement
+* The system should allow the user to check up if their password is correctly written.
+* The system should pop-up an alert window and message if they want to check up their password. 
+#### 2.2.1.2 Non-Functional Requirement
+* The system must have a checkbox as the action to view the password, it should be displayed in (GIVEN_COLOR) and should have an ID named "chkViewPassword".
+* The system must have a label next to the checkbox, it should be displayed in (GIVEN_COLOR) and should have an ID named "lblViewPassword".
+* Whenever the user clicks on the checkbox to view the password and the password text is hidden, then the system must throw a warning message with a window, with two buttons, their texts content being: "No" and "Yes".
+* The system must have the warning window's buttons to be positioned on the same line, and with a given margin. 
+* The system must have the warning window's buttons with the following HTML IDs: "btnNo", when its text is "No" and "btnYes" when its text is "Yes".
+* The system must have the "btnNo" button to be positioned on the left of the "btnYes" button.
+* The system must have the "btnNo" button to be highlighted with a different color, to indicate that it proceeds with the action of viewing the passsword, for security reasons.
+* The system must have a button to indicate whether the user forgot the password and its text should be bold and displayed in (GIVEN_COLOR).
 * The system should have a forget password button or a highlighted label, any of them, colored with (GIVEN_COLOR) and bold.
 * The system's forget password element content should be: "Forgot Password?"
 * The system's forget password element should be below the password's textbox, with a margin of distance from it. 
 * When the user clicks on the forget password element, the system should display a new window which warns the user that a password change e-mail has been sent. 
-* 
-
-#### 2.2.1.3 Domain Requirement 
-## 2.3 Create Account Page
-## 2.4 Forgot Account Page
 ## 2.5 Send Message Page
 ## 2.6 Access Message Page
+* The system's API must return to the frontend to load up the list of the messages still valid and their ids, to sort the view for the user.
 ## 2.7 General 
 ***
 ## 3.Conclusion
