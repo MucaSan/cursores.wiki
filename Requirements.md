@@ -81,9 +81,12 @@ The application's frontend page will be built upon **Angular** framework, alongs
 
 #### 2.2.1.3 Domain Requirement 
 ## 2.3 Create Account Page
-#### 2.2.1.1 Functional Requirement
-#### 2.2.1.2 Non-Functional Requirement
+> 2.3.1 **As the Guest User, I'd like to create an account.**
+#### 2.3.1.1 Functional Requirement
+#### 2.3.1.2 Non-Functional Requirement
+#### 2.3.1.3 Domain Requirement 
 ## 2.4 Forgot Account Page
+> 2.4.1 As the System User, I'd like to remember my password in-case I forgot it. 
 #### 2.2.1.1 Functional Requirement
 * The system should allow the user to check up if their password is correctly written.
 * The system should pop-up an alert window and message if they want to check up their password. 
@@ -100,9 +103,17 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's forget password element content should be: "Forgot Password?"
 * The system's forget password element should be below the password's textbox, with a margin of distance from it. 
 * When the user clicks on the forget password element, the system should display a new window which warns the user that a password change e-mail has been sent. 
+#### 2.2.1.3 Domain Requirement 
+>2.4.2 As the System User, I'd like to see my password in-case I want to check the written value.
 ## 2.5 Send Message Page
+#### 2.2.1.1 Functional Requirement
+#### 2.2.1.2 Non-Functional Requirement
+#### 2.2.1.3 Domain Requirement 
 ## 2.6 Access Message Page
+#### 2.2.1.1 Functional Requirement
+#### 2.2.1.2 Non-Functional Requirement
 * The system's API must return to the frontend to load up the list of the messages still valid and their ids, to sort the view for the user.
+#### 2.2.1.3 Domain Requirement 
 ## 2.7 General 
 ***
 ## 3.Conclusion
