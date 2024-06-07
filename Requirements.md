@@ -79,14 +79,16 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's frontend must return after the successful status for the entry to the login, a JSON body with only the username."
 
 
-#### 2.2.1.3 Domain Requirement 
+
 ## 2.3 Create Account Page
 > 2.3.1 **As the Guest User, I'd like to create an account.**
 #### 2.3.1.1 Functional Requirement
 * The system must have a button where the user can create their account.
-* The system must have three textboxes, corresponding to: Username, Password and Repeat Password.
+* The system mut have a buttomn where the user can clear the text on the username, e-mail, password and repeat password.
+* The system must have four textboxes, corresponding to: Username, Email, Password and Repeat Password.
 * The system must have a button to clear the textboxes content. 
-* The system should color any textboxes, in case anything wrong is done. 
+* The system should color any textboxes, in case anything wrong is done.
+* The system's API when creating a user, must be composed by: id, username, password. 
 #### 2.3.1.2 Non-Functional Requirement
 * The system's create button label should be "Create".
 * The system's create HTML element id should be: "btnCreate".
@@ -95,8 +97,18 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system should color the username's textbox border as red, in case the text inputed already exists in the database. 
 * The system should color the password's textbox border as red, in case the repeated password input is different from the password input.
 * The system should color the repeat password's textbox border as red, in case the repeated password input is different from the password input.
-* The system should color the 
-#### 2.3.1.3 Domain Requirement 
+* The system should color all the textboxes, in case all of them are wrong. 
+* The system's API must be composed by an ID, which is an integer number. 
+* The system's API must be composed by an username, which is a varchar of length 20.
+* The system's API must be composed by an email, which is a varchar of length 50.  
+* The system's API must  be composed by a password, which is a varchar of length 30. 
+* The system's API must verify if the username already exists, and return the status back to the frontend, which then, will be logged by the backend. 
+* The system's frontend must verify if the password textboxes are equal, if they aren't, warn the user with the provided cases.
+* If the user is able to create the user, then the system's API must return a status of the successful action, and then store the user on the users table.
+* If the user isn't able to create the user, then system's API must return the status of the failure action, and then deny the storage of the user on the table.
+
+
+
 
 
 ## 2.4 Forgot Account Page
@@ -117,9 +129,22 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's forget password element content should be: "Forgot Password?"
 * The system's forget password element should be below the password's textbox, with a margin of distance from it. 
 * When the user clicks on the forget password element, the system should display a new window which warns the user that a password change e-mail has been sent. 
+* When the window opens, the system should display the two options of "No" and "Yes".
+* When the window opens, the system should display an e-mail textbox just so the user can write their e-mail to send the message.
+* The system's e-mail textbox HTML id element should be named "txtSend".
+* The system's e-mail button label should be named "Send".
+* The system's e-mail button HTML id element should be named "btnSend".
+
 #### 2.2.1.3 Domain Requirement 
->2.4.2 As the System User, I'd like to see my password in-case I want to check the written value.
->2.4.3 As the Guest User, I'd like to see my password when creating an account.
+>2.4.1 As the System User, I'd like to see my password in-case I want to check the written value.
+> 2.4.2 **As the Guest User, I'd like to see my password when creating an user.**
+#### 2.4.2.1 Functional Requirement
+* The system should  have two a checkboxes so the user can see their password content. 
+#### 2.4.2.2 Non-Functional Requirement
+* The system's checkboxes label content should be: "View password".
+* The system's checkboxes HTML id element should be : "chk_password" and "chk_rpassword".
+* Whenever the user clicks on any checkbox, the system should show the text of the password content to the user. 
+* The system should warn the user 
 
 
 ## 2.5 Send Message Page
