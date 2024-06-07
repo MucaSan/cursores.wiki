@@ -112,11 +112,11 @@ The application's frontend page will be built upon **Angular** framework, alongs
 
 
 ## 2.4 Forgot Account Page
-> 2.4.1 As the System User, I'd like to remember my password in-case I forgot it. 
-#### 2.2.1.1 Functional Requirement
+> 2.4.1 User story: **As the System User, I'd like to remember my password in-case I forgot it.** 
+#### 2.4.1.1 Functional Requirement
 * The system should allow the user to check up if their password is correctly written.
 * The system should pop-up an alert window and message if they want to check up their password. 
-#### 2.2.1.2 Non-Functional Requirement
+#### 2.4.1.2 Non-Functional Requirement
 * The system must have a checkbox as the action to view the password, it should be displayed in (GIVEN_COLOR) and should have an ID named "chkViewPassword".
 * The system must have a label next to the checkbox, it should be displayed in (GIVEN_COLOR) and should have an ID named "lblViewPassword".
 * Whenever the user clicks on the checkbox to view the password and the password text is hidden, then the system must throw a warning message with a window, with two buttons, their texts content being: "No" and "Yes".
@@ -134,10 +134,10 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's e-mail textbox HTML id element should be named "txtSend".
 * The system's e-mail button label should be named "Send".
 * The system's e-mail button HTML id element should be named "btnSend".
+* The system's API should try to send to the user, and create the hash with the respective link that has been sent to the user's background. 
+* The system's frontend should receive the forget password hash when the user clicks it. 
 
-#### 2.2.1.3 Domain Requirement 
->2.4.1 As the System User, I'd like to see my password in-case I want to check the written value.
-> 2.4.2 **As the Guest User, I'd like to see my password when creating an user.**
+> 2.4.2 User story: **As the Guest User, I'd like to see my password when creating an user.**
 #### 2.4.2.1 Functional Requirement
 * The system should  have two a checkboxes so the user can see their password content. 
 #### 2.4.2.2 Non-Functional Requirement
@@ -145,7 +145,6 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's checkboxes HTML id element should be : "chk_password" and "chk_rpassword".
 * Whenever the user clicks on any checkbox, the system should show the text of the password content to the user. 
 * The system should warn the user 
-
 
 ## 2.5 Send Message Page
 #### 2.2.1.1 Functional Requirement
