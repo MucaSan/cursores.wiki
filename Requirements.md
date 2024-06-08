@@ -144,12 +144,30 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's checkboxes label content should be: "View password".
 * The system's checkboxes HTML id element should be : "chk_password" and "chk_rpassword".
 * Whenever the user clicks on any checkbox, the system should show the text of the password content to the user. 
-* The system should warn the user 
 
 ## 2.5 Send Message Page
-#### 2.2.1.1 Functional Requirement
-#### 2.2.1.2 Non-Functional Requirement
-#### 2.2.1.3 Domain Requirement 
+> 2.5.1 User Story: *As any user, I'd like to send messages*
+#### 2.5.1.1 Functional Requirement
+*The system must let the user privately send the message. 
+*The system must create a hash when sending the link. 
+*The system must have a title and a body as textboxes.
+*The system must have a create message button. 
+*The system must provide a warning window when the user clicks send. 
+#### 2.5.1.2 Non-Functional Requirement
+*The system will privately provide the hash by using a specific hash creator (which will be specified) to protect the message content.
+*The system will have a textbox with its label named: "Title".
+*The system's Title textbox HTML id will be "txtTitle".
+*The system will have a textbox with its label named: "Body".
+*The system's Body textbox HTML id will be "txtBody".
+*The system's Send button label will be: "Send".
+*The system's Send button HTML id element will be: "btnSend".
+*The system create button must open a new window when clicked, to confirm the action. 
+*The system must show two buttons, which label will be "Yes" and "No".
+*The system's button HTML ids must be "btnYes" and "btnNo".
+*The system's API must have the following JSON request: id, id_username, title and body. 
+*The system's API must return the given JSON to MariaDB database: id, id_username, title(cryptographed), body(cryptographed),has_seen(initially false), link(hash generated of the message).
+
+#### 2.5.1.3 Domain Requirement 
 ## 2.6 Access Message Page
 #### 2.2.1.1 Functional Requirement
 #### 2.2.1.2 Non-Functional Requirement
