@@ -84,11 +84,13 @@ The application's frontend page will be built upon **Angular** framework, alongs
 > 2.3.1 **As the Guest User, I'd like to create an account.**
 #### 2.3.1.1 Functional Requirement
 * The system must have a button where the user can create their account.
-* The system mut have a buttomn where the user can clear the text on the username, e-mail, password and repeat password.
+* The system mut have a buttomn where the user can clear the text on the username, e-mail, password and repeat.
+password.
 * The system must have four textboxes, corresponding to: Username, Email, Password and Repeat Password.
 * The system must have a button to clear the textboxes content. 
 * The system should color any textboxes, in case anything wrong is done.
 * The system's API when creating a user, must be composed by: id, username, password. 
+* The system must use a hash to cryptography the password, and add a specific key string to it.
 #### 2.3.1.2 Non-Functional Requirement
 * The system's create button label should be "Create".
 * The system's create HTML element id should be: "btnCreate".
@@ -106,6 +108,8 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's frontend must verify if the password textboxes are equal, if they aren't, warn the user with the provided cases.
 * If the user is able to create the user, then the system's API must return a status of the successful action, and then store the user on the users table.
 * If the user isn't able to create the user, then system's API must return the status of the failure action, and then deny the storage of the user on the table.
+* Before cryptographying  the password, the system must add the key string in the start of the password string. (When you're about to implement this, adjust the limit of the password the user can provide to the limit of the varchar database)
+* Given the user has created their password, the system must use the  (GIVEN_ALGORITHM) to cryptography the password.
 
 
 
@@ -167,8 +171,14 @@ The application's frontend page will be built upon **Angular** framework, alongs
 * The system's API must have the following JSON request: id, id_username, title and body. 
 * The system's API must return the given JSON to MariaDB database: id, id_username, title(cryptographed), body(cryptographed),has_seen(initially false), link(hash generated of the message).
 
-#### 2.5.1.3 Domain Requirement 
+>2.5.2 User story: **As the System user, I'd like to send messages with higher security** 
+#### 2.5.2.1 Functional Requirement
+* The system should let the user add a password layer to the message.
+* The system should let the user customize their questions to achieve more security
+#### 2.5.2.2 Non-Functional Requirement
+* The system must let the user 
 ## 2.6 Access Message Page
+> User story: ** As the System User, I'd like to edit my message in case the receiver hasn't seen.**
 #### 2.2.1.1 Functional Requirement
 #### 2.2.1.2 Non-Functional Requirement
 * The system's API must return to the frontend to load up the list of the messages still valid and their ids, to sort the view for the user.
