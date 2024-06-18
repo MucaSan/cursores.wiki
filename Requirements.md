@@ -197,7 +197,7 @@ password.
 
 ## 3.Conclusion
 
-To properly end the requirements, the system database will be stored with the provided user password, and when the cryptography is done, a type of hash encryption and concat will be done to the password. The project will have the development laboratory and the testing laboratory, and the testing scripts will be composed by following the testing pyramid, which is: E2E > Integration > Unitary (in order of amount of tests, E2E being the least and Unitary being the most). The development of the web application should be taking into consideration the good practices of development, TDD and BDD development. 
+To properly end the requirements, the system database will be stored with the provided user password, and when the cryptography is done, a type of hash encryption and concat will be done to the password. The project will have the development laboratory and the testing laboratory, and the testing scripts will be composed by following the testing pyramid, which is: E2E > Integration > Unitary (in order of amount of tests, E2E being the least and Unitary being the most). The development of the web application should be taking into consideration the good practices of development, TDD and BDD development. Ensure SQL Injection and XSS protection. 
 
 
 
