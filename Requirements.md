@@ -111,10 +111,6 @@ password.
 * Before cryptographying  the password, the system must add the key string in the start of the password string. (When you're about to implement this, adjust the limit of the password the user can provide to the limit of the varchar database)
 * Given the user has created their password, the system must use the  (GIVEN_ALGORITHM) to cryptography the password.
 
-
-
-
-
 ## 2.4 Forgot Account Page
 > 2.4.1 User story: **As the System User, I'd like to remember my password in-case I forgot it.** 
 #### 2.4.1.1 Functional Requirement
@@ -174,18 +170,34 @@ password.
 >2.5.2 User story: **As the System user, I'd like to send messages with higher security** 
 #### 2.5.2.1 Functional Requirement
 * The system should let the user add a password layer to the message.
-* The system should let the user customize their questions to achieve more security
+* The system should let the user customize their questions to achieve more security of the message.
 #### 2.5.2.2 Non-Functional Requirement
-* The system must let the user 
+* In the option of password, the system must have a textbox solely with password and label.
+* The system's label name must be "lblMessagePassword" and its content should be "Message password".
+* The system's textbox HTML ID should be "txtMessagePassword". 
+* The system's should only let the user add another layer of question, and it should only be one question to ensure the security and singularity of the question. 
+* The system's question HTML id should be "txtCustomQuestion".
+* The system's question's body should be customizable by the user, and they can insert any value they want on the creation of the message. 
+
 ## 2.6 Access Message Page
-> User story: ** As the System User, I'd like to edit my message in case the receiver hasn't seen.**
-#### 2.2.1.1 Functional Requirement
-#### 2.2.1.2 Non-Functional Requirement
+> User story: ** As the System User, I'd like to edit or delete my message in case the receiver hasn't seen.**
+#### 2.6.1.1 Functional Requirement
+* When logging onto the web application, the user should see the messages which he created, and they should provide info if it has been seen or not. 
+* When logging, the system should allow the user to edit the message.
+#### 2.6.1.2 Non-Functional Requirement
 * The system's API must return to the frontend to load up the list of the messages still valid and their ids, to sort the view for the user.
-#### 2.2.1.3 Domain Requirement 
-## 2.7 General 
-***
+* The system must have buttons to the specific message, show in a table like manner. 
+* The system generated Edit and Delete actions will be numbered according to the user.
+* The system's HTML ids will be "txtEdit" and "txtDelete" and will be concat'd with their number of appearence on the frontend page. 
+* Whenever the user clicks on the edit button, they should be redirected to another window, which they will be able to edit the message content and later on save again. 
+* Whenever the user clicks on the delete button, the buttons should be shown with a window display asking if they'd like to really do this action.
+* The system should show both "Yes" and "No" content for the buttons.
+* The system's HTML  ids should be "btnYes" and "btnNo".
+* The system's no button should be highlighted, in-case the user does the action automatically. 
+
 ## 3.Conclusion
+
+To properly end the requirements, the system database will be stored with the provided user password, and when the cryptography is done, a type of hash encryption and concat will be done to the password. The project will have the development laboratory and the testing laboratory, and the testing scripts will be composed by following the testing pyramid, which is: E2E > Integration > Unitary (in order of amount of tests, E2E being the least and Unitary being the most). The development of the web application should be taking into consideration the good practices of development, TDD and BDD development. 
 
 
 
